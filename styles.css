@@ -1,0 +1,47 @@
+/* Siga as orientações no arquivo README para concluir o exercício */
+
+.container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: green;
+    display: flex;
+    flex-direction: column;
+    color: blue;
+}
+
+
+.cabecalho{
+    background-color: #dd0b8c;
+    margin: auto;
+}
+
+.principal{
+    color: aquamarine;
+    font-weight: bold;
+    font-size: 32px;
+}
+
+.subtitulo{
+    color: #e2f535;
+}
+
+.conteudo{
+    background-color: rgb(221, 184, 138);
+    color: chocolate;
+}
+
+.conteudo p{
+    color: #E4005A;
+    font-size: 42px;
+}
+
+.conteudo p:nth-child(4){
+    color: purple;
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 480px) {
+    .container{
+        background-color: lightblue;
+    }
+}
